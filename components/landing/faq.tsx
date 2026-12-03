@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What do I need to run it?",
     answer:
-      "Just Docker with Compose. Postgres and the app start together with a single command — clone, set one secret, and you are running in minutes. Prefer the host? Node.js 22+ works too.",
+      "Just Docker with Compose. Postgres and the app start together with a single command — clone, set one secret, and you are running in minutes. Prefer the host? Node.js 22.13+ works too.",
   },
   {
     question: "What makes it AI-first?",

@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](./tsconfig.json)
 [![Prisma](https://img.shields.io/github/package-json/dependency-version/skipbit/slipway/dev/prisma?label=Prisma&logo=prisma&logoColor=white&color=2D3748)](./prisma/schema.prisma)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](./docker-compose.yml)
-[![Node](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](./.nvmrc)
+[![Node](https://img.shields.io/badge/node-%3E%3D22.13-339933?logo=node.js&logoColor=white)](./.nvmrc)
 
 **English** | [日本語](#slipway--ai-first-saas-ボイラープレート)
 
@@ -64,7 +64,7 @@ Upgrading a clone from before migrations landed? Its database has no
 migration history, so `migrate deploy` stops with `P3005`. Wipe it and start
 clean: `docker compose down -v`.
 
-Prefer the host? With Node.js 22+ and the compose Postgres running
+Prefer the host? With Node.js 22.13+ and the compose Postgres running
 (`docker compose up db`), point `DATABASE_URL` at `localhost:5432` in `.env`,
 then `npm install && npx prisma migrate deploy && npm run dev`.
 
@@ -257,7 +257,7 @@ docker compose exec app npx prisma generate
 ン履歴が無いため `migrate deploy` が `P3005` で停止します。`docker compose
 down -v` で一度消してから起動してください。
 
-ホストで直接動かしたい場合は、Node.js 22+ と compose の Postgres
+ホストで直接動かしたい場合は、Node.js 22.13+ と compose の Postgres
 (`docker compose up db`)を用意し、`.env` の `DATABASE_URL` を
 `localhost:5432` に向けて `npm install && npx prisma migrate deploy && npm run dev`。
 
