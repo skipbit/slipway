@@ -35,6 +35,13 @@ updates:
           - "prisma"
           - "@prisma/client"
           - "@prisma/adapter-pg"
+    ignore:
+      # Prisma 8 replaces the generated client and the migration format, so
+      # moving to it is a planned migration rather than a version bump.
+      - dependency-name: "prisma"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@prisma/*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
